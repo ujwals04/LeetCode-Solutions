@@ -1,19 +1,25 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
-        Set<List<Integer>> result=new HashSet<>();
-        for(int i=0;i<nums.length-2;i++){
-            for(int j=i+1;j<nums.length-1;j++){
-                for(int k=j+1;k<nums.length;k++){
-                    if(nums[i]+nums[j]+nums[k]==target){
-                        List<Integer>temp=new ArrayList<>();
-                        temp.add(nums[i]);
-                        temp.add(nums[j]);
-                        temp.add(nums[k]);
-                        Collections.sort(temp);
-                        result.add(temp);
-                    }
+        int n = nums.length;
+        int target=0;
+        Set<List<Integer>>result = new HashSet<>();
+        for(int i=0;i<n;i++){
+            
+            Map<Integer,Integer>map=new HashMap<>();
+            
+            for(int j=i+1;j<n;j++){
+                ArrayList<Integer>list=new ArrayList<>();
+                int comp=target-nums[i]-nums[j];
+                if(map.containsKey(comp)){
+                    list.add(nums[i]);
+                    list.add(comp);
+                    list.add(nums[j]);
+                    
+                    Collections.sort(list);
+                    result.add(list);
                 }
-            }
+                map.put(nums[j],j);   
+            }   
         }
         return new ArrayList<>(result);
     }
