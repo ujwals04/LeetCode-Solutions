@@ -29,7 +29,7 @@ class Solution {
                 eR--;
             }
             //firstcol-> endrow-startrow
-            if(sC<eC){
+            if(sC<=eC){
                 for(int i=eR;i>=sR;i--){
                     ans.add(matrix[i][sC]);
                 }
