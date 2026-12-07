@@ -22,7 +22,7 @@ class Solution {
             }
             eC--;
             //lastrow -> end col- start col
-            if(sR<eR){
+            if(sR<=eR){
                 for(int i=eC;i>=sC;i--){
                     ans.add(matrix[eR][i]);
                 }
