@@ -8,10 +8,10 @@ class Solution {
 
         for(int i=0;i<nums.length;i++){
             currMax+=nums[i];
-            // currMax=Math.max(0,currMax);
-            if(currMax<0){
-                currMax=0;
-            }
+            currMax=Math.max(0,currMax);
+            // if(currMax<0){
+            //     currMax=0;
+            // }
             maxSum=Math.max(currMax,maxSum);
 
             currMin+=nums[i];
