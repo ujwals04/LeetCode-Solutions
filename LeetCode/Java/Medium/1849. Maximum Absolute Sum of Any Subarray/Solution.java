@@ -6,7 +6,7 @@ class Solution {
         int currMin=0;
         int minSum=0;
 
-        for(int i=1;i<nums.length;i++){
+        for(int i=0;i<nums.length;i++){
             currMax+=nums[i];
 
             currMax=Math.max(0,currMax);
