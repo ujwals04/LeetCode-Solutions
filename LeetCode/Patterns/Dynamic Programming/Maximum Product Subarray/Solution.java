@@ -1,7 +1,7 @@
 class Solution {
     public int maxProduct(int[] nums) {
         int maxProd=0;
-        int prod = 1;
+        int prod = ;
         for(int num:nums){
             prod*=num;
             maxProd=Math.max(maxProd,prod);
