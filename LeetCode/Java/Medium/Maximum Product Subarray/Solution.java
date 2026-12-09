@@ -5,7 +5,7 @@ class Solution {
         for(int num:nums){
             prod*=num;
             maxProd=Math.max(maxProd,prod);
-            if(prod==0||prod){
+            if(prod==0){
                 prod=1;
             }
         }
