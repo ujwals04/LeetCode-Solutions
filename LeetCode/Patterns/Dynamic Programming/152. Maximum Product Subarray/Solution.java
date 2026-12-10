@@ -8,14 +8,18 @@ class Solution {
         for(int i=1;i<nums.length;i++){
 
             if(nums[i]<0){
-                int t=maxProd;
-                maxProd=minProd;
-                minProd=t;
-            }
+                // int t=maxProd;
+                // maxProd=minProd;
+                // minProd=t;
+                int max=maxProd;
+                int min=minProd;
+                maxProd=Math.max(nums[i],nums[i]*min);
+                minProd=Math.min(nums[i],nums[i]*max);
+            }else{
 
             maxProd=Math.max(nums[i],nums[i]*maxProd);
             minProd=Math.min(nums[i],nums[i]*minProd);
-
+            }
             prod=Math.max(maxProd,prod);
 
         }
