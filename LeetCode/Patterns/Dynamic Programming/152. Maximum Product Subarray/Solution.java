@@ -13,6 +13,6 @@ class Solution {
                 prod=1;
             }
         }
-        return maxProd;
+        return Math.max(maxProd,minProd);
     }
 }
