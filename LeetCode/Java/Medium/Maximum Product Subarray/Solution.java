@@ -10,7 +10,7 @@ class Solution {
             minProd=Math.min(prod,minProd);
 
             if(prod==0){
-                prod=1;
+                prod=nums[i];
             }
         }
         return maxProd;
