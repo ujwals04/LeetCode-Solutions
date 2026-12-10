@@ -11,11 +11,14 @@ class Solution {
             currMaxProd=Math.max(nums[i],prod);
             currMinProd=Math.min(prod,nums[i]);
 
-            maxProd=Math.max(currMaxProd,currMinProd);
+            maxProd=Math.max(currMaxProd,maxProd);
+            minProd=Math.min(currMinProd,minProd);
 
-            if(prod==0 && i<nums.length){
-                prod=nums[i];
-            }
+            maxProd=Math.max(maxProd,minProd);
+
+            // if(prod==0 && i<nums.length){
+            //     prod=nums[i];
+            // }
         }
         return maxProd;
     }
