@@ -6,10 +6,10 @@ class Solution {
 
         for(int i=1;i<nums.length;i++){
             prod*=nums[i];
-            maxProd=Math.max(maxProd,prod);
+            maxProd=Math.max(nums,prod);
             minProd=Math.min(prod,minProd);
 
-            if(prod==0){
+            if(prod==0 && i<nums.length){
                 prod=nums[i];
             }
         }
