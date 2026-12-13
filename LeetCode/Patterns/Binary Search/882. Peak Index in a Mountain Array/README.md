@@ -8,8 +8,8 @@
 Array, Binary Search, Ternary Search
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 79.8 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
