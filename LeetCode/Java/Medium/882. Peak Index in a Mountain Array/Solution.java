@@ -7,12 +7,18 @@ class Solution {
         while(start<=end){
             int mid=start+(end-start)/2;
             if(arr[mid]>arr[mid+1]){
-                peak=mid;
+                // peak=mid;
                 end=mid-1;
             }else{
                 start=mid+1;
             }
         }
+        for(int i=0;i<n;i++){
+            if(arr[i]>arr[peak]){
+                peak=i;
+            }
+        }
+
         return peak;
     }
 }
