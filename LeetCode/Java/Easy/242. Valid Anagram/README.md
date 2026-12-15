@@ -8,8 +8,8 @@
 Hash Table, String, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 234 ms
-- **Memory:** 47.9 MB
+- **Runtime:** 4 ms
+- **Memory:** 45.9 MB
 
 ---
 

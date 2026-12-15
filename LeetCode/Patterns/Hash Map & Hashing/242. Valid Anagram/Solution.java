@@ -4,17 +4,6 @@ class Solution {
         char cht[]=t.toCharArray();
         Arrays.sort(chs);
         Arrays.sort(cht);
-        s="";t="";
-        for(char c:chs){
-            s+=c;
-        }
-        for(char c:cht){
-            t+=c;
-        }
-        if(s.equals(t)){
-            return true;
-        }else{
-            return false;
-        }
+       return Arrays.equals(chs,cht);
     }
 }
